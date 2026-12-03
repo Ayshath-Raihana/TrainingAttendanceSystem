@@ -1,0 +1,19 @@
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Java compiled files
+*.class
+
+# Build output
+/build/
+/target/
+
+# Eclipse
+.metadata/
+bin/
+
+# Temporary files
+*.log
+*.tmp
